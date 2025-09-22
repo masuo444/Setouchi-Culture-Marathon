@@ -29,6 +29,17 @@ body {
   animation: fadeInUp 1s ease;
 }
 
+.hero-logo {
+  margin-bottom: 30px;
+  animation: fadeInDown 1.2s ease;
+}
+
+.hero-logo img {
+  width: 250px;
+  height: auto;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.4));
+}
+
 .hero-title-en {
   font-family: 'Montserrat', sans-serif;
   font-size: 3.5rem;
@@ -541,6 +552,17 @@ footer {
   }
 }
 
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .hero {
@@ -551,6 +573,10 @@ footer {
   .hero-title-en {
     font-size: 2rem;
     line-height: 1.2;
+  }
+
+  .hero-logo img {
+    width: 180px;
   }
 
   .hero-title-ja {
@@ -691,6 +717,10 @@ footer {
 
   .hero-date {
     font-size: 1rem;
+  }
+
+  .hero-logo img {
+    width: 150px;
   }
 
   .hero-location {
